@@ -4,6 +4,9 @@ name: LibreLane (RTL to GDSII)
 # synthesis, floorplan/PDN, placement, CTS, routing with antenna repair,
 # Magic/KLayout DRC, LVS and multi-corner STA. Takes a while, so it runs only
 # when the hardware or its configuration changes, or on demand.
+permissions:
+  contents: read
+
 on:
   workflow_dispatch:
   push:
